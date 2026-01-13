@@ -3,3 +3,7 @@
 Just an Austrian who has access to a Linux device.
 
 [Feel free to send me mail.](mailto:thesnowbox@icloud.com)
+
+---
+
+![schnow265's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=schnow265&theme=github-compact)
