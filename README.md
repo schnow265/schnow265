@@ -2,7 +2,7 @@
 
 Just an Austrian who has access to a Linux device.
 
-[Feel free to send me mail.](mailto:thesnowbox@icloud.com)
+[Feel free to send me mail.](mailto:contact@schnow265.dev)
 
 ---
 
